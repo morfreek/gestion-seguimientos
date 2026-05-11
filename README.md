@@ -84,6 +84,46 @@ El archivo Excel debe contener las siguientes columnas (primera fila = encabezad
 - **zod** - Validación de esquemas
 - **uuid** - Generación de IDs únicos
 
+## 🤖 Trabajando con IA (Claude/Copilot)
+
+Este proyecto incluye un archivo `CONTEXTO_PROYECTO.md` con toda la arquitectura, decisiones técnicas y convenciones del código. 
+
+### Cómo usar el contexto
+
+Al iniciar una conversación con Claude sobre este proyecto, comienza con:
+
+```
+"Lee el archivo CONTEXTO_PROYECTO.md para entender el proyecto antes de hacer cambios"
+```
+
+### Ejemplos de uso efectivo
+
+**Para nuevas funcionalidades:**
+```
+"Revisa CONTEXTO_PROYECTO.md y luego agrega un botón para exportar estudiantes a Excel"
+```
+
+**Para correcciones:**
+```
+"Consulta CONTEXTO_PROYECTO.md sección 'Problemas Resueltos' y arregla el bug en X"
+```
+
+**Para mantener coherencia:**
+```
+"Según CONTEXTO_PROYECTO.md, crea un nuevo componente siguiendo las convenciones del proyecto"
+```
+
+### Ventajas
+
+✅ **Ahorra tiempo** - Claude entiende el proyecto en minutos, no horas  
+✅ **Mantiene consistencia** - Sigue las convenciones establecidas  
+✅ **Evita errores repetidos** - Conoce problemas ya resueltos  
+✅ **Decisiones documentadas** - Entiende el "por qué" de cada elección técnica  
+
+### Actualizar el contexto
+
+Si realizas cambios arquitectónicos importantes, actualiza `CONTEXTO_PROYECTO.md` para mantener la documentación al día.
+
 ---
 
 **Última actualización**: Mayo 2026
