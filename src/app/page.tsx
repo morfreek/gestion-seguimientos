@@ -1,66 +1,73 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+'use client';
+
+import { FiDatabase, FiList, FiUpload, FiUsers } from '@/components/icons';
+import { Card, Col, Container, Row } from 'react-bootstrap';
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <Container fluid>
+      <Row className="mb-2">
+        <Col>
+          <h1 className="h3 mb-1">Sistema de Gestión de Seguimiento Estudiantil</h1>
+          <p className="text-muted small mb-0">
+            Plataforma integral para la gestión administrativa y seguimiento académico
           </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+        </Col>
+      </Row>
+
+      <Row className="g-2 mb-2">
+        <Col>
+          <Card className="border-primary">
+            <Card.Body className="py-2">
+              <div className="d-flex align-items-center justify-content-between mb-2">
+                <div className="d-flex align-items-center">
+                  <FiDatabase size={36} className="text-primary me-2" />
+                  <div>
+                    <h5 className="mb-0">Módulo de Carga de Datos</h5>
+                    <p className="text-muted small mb-0">
+                      Importación, gestión y consulta de información estudiantil
+                    </p>
+                  </div>
+                </div>
+                <a href="/carga-datos" className="btn btn-primary btn-sm">
+                  Acceder al Módulo
+                </a>
+              </div>
+              
+              <Row className="g-2">
+                <Col md={4}>
+                  <div className="d-flex align-items-start">
+                    <FiUpload className="text-primary me-2 mt-1" size={18} />
+                    <div>
+                      <strong className="small">Importar Datos</strong>
+                      <p className="small text-muted mb-0">Carga archivos Excel con validación automática</p>
+                    </div>
+                  </div>
+                </Col>
+                <Col md={4}>
+                  <div className="d-flex align-items-start">
+                    <FiList className="text-success me-2 mt-1" size={18} />
+                    <div>
+                      <strong className="small">Historial Completo</strong>
+                      <p className="small text-muted mb-0">Trazabilidad de todas las cargas</p>
+                    </div>
+                  </div>
+                </Col>
+                <Col md={4}>
+                  <div className="d-flex align-items-start">
+                    <FiUsers className="text-info me-2 mt-1" size={18} />
+                    <div>
+                      <strong className="small">Búsqueda Avanzada</strong>
+                      <p className="small text-muted mb-0">Filtros múltiples con paginación</p>
+                    </div>
+                  </div>
+                </Col>
+              </Row>
+            </Card.Body>
+          </Card>
+        </Col>
+      </Row>
+    </Container>
   );
 }
+
